@@ -3,6 +3,7 @@ START
 CubeGen v2.8.6  11 November 2021
 =====================================
 Reading Model      : model.txt
+Error: Duplicate id 'ID'
 Preparing Template : \GitHub\CubeGen\Templates\template.txt
 Generating Code    : code.txt
 Ready
